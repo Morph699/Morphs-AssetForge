@@ -1,4 +1,4 @@
-<img width="1024" height="1536" alt="AssetForge" src="https://github.com/user-attachments/assets/b2dd416c-5f75-4ef8-9f07-2ea59ad67bf4" />
+<img width="896" height="372" alt="image" src="https://github.com/user-attachments/assets/16d89639-ab81-49a1-bac3-b2e20ca700ff" />
 
 # Morphs AssetForge & Icon Master (v3.1)
 **Product ID:** 4 | **Ecosystem Symbol:** `&` | **Platform:** Windows Desktop Native & Hybrid Web/PWA
